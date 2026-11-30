@@ -69,10 +69,17 @@ a {
     background: #f5f5f5;
 }
 
-.power-table th:last-child,
-.power-table td:last-child {
-    text-align: right;
-    width: 110px;
+.power-table {
+    width: 100%;
+    max-width: 900px;
+    table-layout: fixed;
+}
+
+.power-table th,
+.power-table td {
+    width: 50%;
+    vertical-align: top;
+    overflow-wrap: break-word;
 }
 
 
